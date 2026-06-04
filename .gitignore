@@ -1,0 +1,6 @@
+# 忽略 PyCharm 的项目配置文件夹
+.idea/
+
+# 忽略 Python 编译产生的临时文件
+__pycache__/
+*.pyc
